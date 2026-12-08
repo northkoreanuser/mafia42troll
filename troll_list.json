@@ -745,18 +745,26 @@
   },
   {
     "id": "foible",
-    "memo": "게임 안끝내는 빌런"
+    "memo": "게임 안끝내는 빌런",
+    "replay": "19fa53dcab2d282d1a0097ae4c654a37",
+    "replayPlayer": 2
   },
   {
     "id": "대소사",
-    "memo": "게임 안끝내는 빌런"
+    "memo": "게임 안끝내는 빌런",
+    "replay": "19fa53dcab2d282d1a0097ae4c654a37",
+    "replayPlayer": 3
   },
   {
     "id": "써밋패시브",
-    "memo": "게임 안끝내는 빌런"
+    "memo": "게임 안끝내는 빌런",
+    "replay": "19fa53dcab2d282d1a0097ae4c654a37",
+    "replayPlayer": 4
   },
   {
     "id": "julila",
-    "memo": "게임 안끝내는 빌런"
+    "memo": "게임 안끝내는 빌런",
+    "replay": "19fa53dcab2d282d1a0097ae4c654a37",
+    "replayPlayer": 7
   }
 ]
