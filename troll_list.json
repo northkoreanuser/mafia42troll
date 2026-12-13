@@ -834,5 +834,17 @@
     "memo": "팀킬",
     "replay": "d5e377f88b31c63ebf45ac3b2c0feac1",
     "replayPlayer": 9
+  },
+  {
+    "id": "스즈키아이리",
+    "memo": "골프갓파 부계 투폰 친플 팀킬 어뷰징",
+    "replay": "a79d2e28efbbb39b1677aacd547ef6e9",
+    "replayPlayer": 1
+  },
+  {
+    "id": "골프갓파",
+    "memo": "스즈키아이리 부계 투폰",
+    "replay": "a79d2e28efbbb39b1677aacd547ef6e9",
+    "replayPlayer": 5
   }
 ]
