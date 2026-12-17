@@ -856,5 +856,17 @@
     "memo": "팀킬",
     "replay": "d208d64f0a50559b35697a868a5424e4",
     "replayPlayer": 10
+  },
+  {
+    "id": "고양이비스킷",
+    "memo": "투폰/친플(7이랑) 7 성불 대신 6성불할 이유 없음",
+    "replay": "fc8fdf4815a5d5b556b89f2be157a4ce",
+    "replayPlayer": 3
+  },
+  {
+    "id": "성구리4",
+    "memo": "투폰/친플(3이랑) + 고의 패작",
+    "replay": "fc8fdf4815a5d5b556b89f2be157a4ce",
+    "replayPlayer": 7
   }
 ]
