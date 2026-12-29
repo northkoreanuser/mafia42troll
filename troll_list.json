@@ -892,5 +892,17 @@
     "memo": "게임 안끝내는 빌런",
     "replay": "fbe423473268e38c06bb513810884c43",
     "replayPlayer": 2
+  },
+  {
+    "id": "강원의딸",
+    "memo": "팀킬 시도 총구돌림",
+    "replay": "61c66c41024dd07a832d4053846337a1",
+    "replayPlayer": 9
+  },
+  {
+    "id": "꼬무락지",
+    "memo": "팀킬 시도 총구돌림",
+    "replay": "61c66c41024dd07a832d4053846337a1",
+    "replayPlayer": 10
   }
 ]
